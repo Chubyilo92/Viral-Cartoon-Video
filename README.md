@@ -1,3 +1,5 @@
+> **New chat? Start with [`docs/FRESH-CHAT-START.md`](docs/FRESH-CHAT-START.md)** — setup + how to build and schedule the JJ puppy videos (Dinkly format) and the CoupleIn quiz reels (Lovelee format).
+
 > **19 Nov 2026: JJ now runs the Dinkly remake format only — start at [`docs/DINKLY-FORMAT.md`](docs/DINKLY-FORMAT.md)** (CoupleIn app account quiz reels: [`docs/LOVELEE-FORMAT.md`](docs/LOVELEE-FORMAT.md); JJ builders `pipeline/make_note.py`, `pipeline/make_split.py`; specs `pipeline/specs/dk_*.py`; week 1 schedule `docs/dinkly-week1-posting.csv`).
 
 # Viral Cartoon Video — JJ puppy video pipeline
